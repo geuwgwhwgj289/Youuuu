@@ -1,0 +1,725 @@
+
+[thread Signal Catcher, id 20]
+
+[thread HeapTaskDaemon, id 21]
+
+[thread ReferenceQueueDaemon, id 22]
+java.lang.Object.wait(Native Method)
+java.lang.Object.wait(Object.java:405)
+java.lang.Object.wait(Object.java:543)
+java.lang.Daemons$ReferenceQueueDaemon.runInternal(Daemons.java:251)
+java.lang.Daemons$Daemon.run(Daemons.java:131)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread FinalizerDaemon, id 23]
+java.lang.Object.wait(Native Method)
+java.lang.Object.wait(Object.java:405)
+java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:207)
+java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:228)
+java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:331)
+java.lang.Daemons$Daemon.run(Daemons.java:131)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread FinalizerWatchdogDaemon, id 24]
+java.lang.Object.wait(Native Method)
+java.lang.Object.wait(Object.java:405)
+java.lang.Object.wait(Object.java:543)
+java.lang.Daemons$FinalizerWatchdogDaemon.sleepUntilNeeded(Daemons.java:464)
+java.lang.Daemons$FinalizerWatchdogDaemon.runInternal(Daemons.java:444)
+java.lang.Daemons$Daemon.run(Daemons.java:131)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread Jit thread pool worker thread 0, id 25]
+
+[thread Profile Saver, id 30]
+
+[thread main, id 2]
+dalvik.system.VMStack.getThreadStackTrace(Native Method)
+java.lang.Thread.getStackTrace(Thread.java:1841)
+com.sdk.crashreport.ReportUtils.printStackTrace2Log(ReportUtils.java:941)
+com.sdk.crashreport.CrashHandler.generateCrashLog(CrashHandler.java:128)
+com.sdk.crashreport.CrashHandler.crashGenFinishCallback(CrashHandler.java:176)
+com.sdk.crashreport.CrashHandler.reportJavaException(CrashHandler.java:78)
+com.sdk.crashreport.CrashHandler.uncaughtException(CrashHandler.java:59)
+java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+
+[thread binder:12507_1, id 26]
+
+[thread binder:12507_2, id 27]
+
+[thread binder:12507_3, id 29]
+
+[thread va.android.bg, id 31]
+android.os.MessageQueue.nativePollOnce(Native Method)
+android.os.MessageQueue.next(MessageQueue.java:335)
+android.os.Looper.loopOnce(Looper.java:187)
+android.os.Looper.loop(Looper.java:319)
+android.os.HandlerThread.run(HandlerThread.java:67)
+
+[thread REUP, id 35]
+android.os.MessageQueue.nativePollOnce(Native Method)
+android.os.MessageQueue.next(MessageQueue.java:335)
+android.os.Looper.loopOnce(Looper.java:187)
+android.os.Looper.loop(Looper.java:319)
+android.os.HandlerThread.run(HandlerThread.java:67)
+
+[thread WifiManagerThread, id 37]
+android.os.MessageQueue.nativePollOnce(Native Method)
+android.os.MessageQueue.next(MessageQueue.java:335)
+android.os.Looper.loopOnce(Looper.java:187)
+android.os.Looper.loop(Looper.java:319)
+android.os.HandlerThread.run(HandlerThread.java:67)
+
+[thread pool-4-thread-1, id 38]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3466)
+java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3437)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1623)
+java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1071)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1131)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread pool-7-thread-1, id 39]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3466)
+java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3437)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1623)
+java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1071)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1131)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread pool-6-thread-1, id 40]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3466)
+java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3437)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1623)
+java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1071)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1131)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread pool-5-thread-1, id 41]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3466)
+java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3437)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1623)
+java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1071)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1131)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread Statis_SDK_Send_Worker, id 42]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3466)
+java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3437)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1623)
+java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1071)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1131)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread queued-work-looper, id 44]
+android.os.MessageQueue.nativePollOnce(Native Method)
+android.os.MessageQueue.next(MessageQueue.java:335)
+android.os.Looper.loopOnce(Looper.java:187)
+android.os.Looper.loop(Looper.java:319)
+android.os.HandlerThread.run(HandlerThread.java:67)
+
+[thread logkit, id 45]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1672)
+java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1188)
+java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:905)
+java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1071)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1131)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread writer_klog, id 46]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3466)
+java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3437)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1623)
+tv.athena.klog.hide.writer.b.run(FileWriter.kt:452)
+
+[thread OkHttp ConnectionPool, id 47]
+java.lang.Object.wait(Native Method)
+com.android.okhttp.ConnectionPool$1.run(ConnectionPool.java:106)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread pool-3-thread-1, id 48]
+jdk.internal.misc.Unsafe.park(Native Method)
+java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3466)
+java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3437)
+java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1623)
+java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1071)
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1131)
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+java.lang.Thread.run(Thread.java:1012)
+
+[thread RenderThread, id 49]
+
+[thread main, id 2]
+dalvik.system.VMStack.getThreadStackTrace(Native Method)
+java.lang.Thread.getStackTrace(Thread.java:1841)
+com.sdk.crashreport.ReportUtils.printStackTrace2Log(ReportUtils.java:952)
+com.sdk.crashreport.CrashHandler.generateCrashLog(CrashHandler.java:128)
+com.sdk.crashreport.CrashHandler.crashGenFinishCallback(CrashHandler.java:176)
+com.sdk.crashreport.CrashHandler.reportJavaException(CrashHandler.java:78)
+com.sdk.crashreport.CrashHandler.uncaughtException(CrashHandler.java:59)
+java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+
+CURRENT_LOGCAT:
+
+--------- beginning of system
+04-13 15:45:49.221 11504 11504 W Looper  : Loop again would have the queued messages be executed before this one completed.
+--------- beginning of main
+04-13 15:46:00.399 11504 11504 I InsetsSourceConsumer: applyRequestedVisibilityToControl: visible=false, type=ime, host=com.lulu.lulubox/com.lulu.lulubox.main.ui.GameDetailActivity
+04-13 15:46:00.411 11504 12114 E AppUpdate: need retry resCode=502 this=url=http://iupdateplf.duowan.com/check4update?pid=virtualgame-android&t=20250413034558&sv=6.2.2&f=1&n=2f645a1dfd28a68113fd8abcd3ecf7ab&uinfo_mc=official&enableFlavor=false&uinfo_mb=samsung&uinfo_mm=SM-A165F&enableChannel=true&uinfo_ov=14 mRetryCount=2 mBackupUrls=null
+04-13 15:46:00.411 11504 12114 E AppUpdate: stop retry http connect, this=url=http://iupdateplf.duowan.com/check4update?pid=virtualgame-android&t=20250413034558&sv=6.2.2&f=1&n=2f645a1dfd28a68113fd8abcd3ecf7ab&uinfo_mc=official&enableFlavor=false&uinfo_mb=samsung&uinfo_mm=SM-A165F&enableChannel=true&uinfo_ov=14 mRetryCount=2 mBackupUrls=null
+04-13 15:46:00.411 11504 12114 E AppUpdate: http code: 502
+04-13 15:46:00.414 11504 12114 E AppUpdate: [Http Update Query] resCode Error! resCode:502
+04-13 15:46:00.512 11504 11525 D InputTransport: Input channel destroyed: 'ClientS', fd=416
+04-13 15:46:00.512 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RbnAbI-pDn4EHQvtnuq4-A==/com.sec.android.app.sbrowser-tGEYTQZRxUGD1rFVOeLKqA==/base.apk' with 1 weak references
+04-13 15:46:00.514 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RHGyu-zfV2YJpFfamrEMFw==/com.guidelinetoolkit.eightballmaster-eoAAzp_QAo5E8ZAEpxToBQ==/base.apk' with 1 weak references
+04-13 15:46:00.514 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RHGyu-zfV2YJpFfamrEMFw==/com.guidelinetoolkit.eightballmaster-eoAAzp_QAo5E8ZAEpxToBQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.514 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RHGyu-zfV2YJpFfamrEMFw==/com.guidelinetoolkit.eightballmaster-eoAAzp_QAo5E8ZAEpxToBQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.514 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RHGyu-zfV2YJpFfamrEMFw==/com.guidelinetoolkit.eightballmaster-eoAAzp_QAo5E8ZAEpxToBQ==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.514 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RHGyu-zfV2YJpFfamrEMFw==/com.guidelinetoolkit.eightballmaster-eoAAzp_QAo5E8ZAEpxToBQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.514 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~NNxJBMiO4ln_Zg6l3F-rJQ==/org.chromium.webapk.a4f016f44db8d729a_v2-Juz0-wGmGEDym58A-Ed_1w==/base.apk' with 1 weak references
+04-13 15:46:00.514 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Y3eJXyiZl24huqKLZkSY4g==/com.telea7la.habal3-puoFSdjZxwqnQcRFBroJ-Q==/base.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Y3eJXyiZl24huqKLZkSY4g==/com.telea7la.habal3-puoFSdjZxwqnQcRFBroJ-Q==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Y3eJXyiZl24huqKLZkSY4g==/com.telea7la.habal3-puoFSdjZxwqnQcRFBroJ-Q==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Y3eJXyiZl24huqKLZkSY4g==/com.telea7la.habal3-puoFSdjZxwqnQcRFBroJ-Q==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Y3eJXyiZl24huqKLZkSY4g==/com.telea7la.habal3-puoFSdjZxwqnQcRFBroJ-Q==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~cY9cIauQ2R3AqyxkO9iSBg==/com.ninjakiwi.bloonstd6-KuYepI-t7eOdCeLi6wTH6Q==/base.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~E8udAS7rrLPBCQ5SQX-4lQ==/app.ai.lab.bitaimplus-xjbK-EL0ZiZubhOpBflx7Q==/base.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~sD-iF6rVgyF5bVoqoK0hWA==/com.gfxtool.fps.booster.gamebooster-JZKLOefvebtxscc9jyS83g==/base.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~sD-iF6rVgyF5bVoqoK0hWA==/com.gfxtool.fps.booster.gamebooster-JZKLOefvebtxscc9jyS83g==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~sD-iF6rVgyF5bVoqoK0hWA==/com.gfxtool.fps.booster.gamebooster-JZKLOefvebtxscc9jyS83g==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6DfPP1oNDvXArQp5xrJgNQ==/com.zoodel.kz-RdHnMCtyG9C2_Ld0BTgWmw==/base.apk' with 1 weak references
+04-13 15:46:00.515 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6DfPP1oNDvXArQp5xrJgNQ==/com.zoodel.kz-RdHnMCtyG9C2_Ld0BTgWmw==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZiMseg2Xe7tXuVl4Z7vuDQ==/net.kdt.pojavlaunch-ETfRaTlrDfSohuhEQKLlVg==/base.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZiMseg2Xe7tXuVl4Z7vuDQ==/net.kdt.pojavlaunch-ETfRaTlrDfSohuhEQKLlVg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZiMseg2Xe7tXuVl4Z7vuDQ==/net.kdt.pojavlaunch-ETfRaTlrDfSohuhEQKLlVg==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~2xK_Rs6m4L6_hhUdp1EVvQ==/com.botaotrick.nickshock-qLg3rJShqvcbczwzwzix9g==/base.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~2xK_Rs6m4L6_hhUdp1EVvQ==/com.botaotrick.nickshock-qLg3rJShqvcbczwzwzix9g==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~2xK_Rs6m4L6_hhUdp1EVvQ==/com.botaotrick.nickshock-qLg3rJShqvcbczwzwzix9g==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~2xK_Rs6m4L6_hhUdp1EVvQ==/com.botaotrick.nickshock-qLg3rJShqvcbczwzwzix9g==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D8zdKJCysVnodcSQTyN7aQ==/io.appground.blek-hFd2fbsIZVbNYUXddWVsMA==/base.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D8zdKJCysVnodcSQTyN7aQ==/io.appground.blek-hFd2fbsIZVbNYUXddWVsMA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D8zdKJCysVnodcSQTyN7aQ==/io.appground.blek-hFd2fbsIZVbNYUXddWVsMA==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D8zdKJCysVnodcSQTyN7aQ==/io.appground.blek-hFd2fbsIZVbNYUXddWVsMA==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZJLAzl0_Q11_jALTCS499Q==/hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity-kkcRbAWggaSGnY8jFHqPmQ==/base.apk' with 1 weak references
+04-13 15:46:00.516 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZJLAzl0_Q11_jALTCS499Q==/hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity-kkcRbAWggaSGnY8jFHqPmQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZJLAzl0_Q11_jALTCS499Q==/hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity-kkcRbAWggaSGnY8jFHqPmQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZJLAzl0_Q11_jALTCS499Q==/hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity-kkcRbAWggaSGnY8jFHqPmQ==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZJLAzl0_Q11_jALTCS499Q==/hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity-kkcRbAWggaSGnY8jFHqPmQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~utI1nNyycjqavqAEr0CyUA==/com.noodlecake.altosodyssey-M9R1bq2x1J3BlWNv_WLqWw==/base.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~7lZWSVe3vopHAKmjIJIWOw==/com.playstation.remoteplay-5PREj9nRehEjz_P-5JQbvA==/base.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~migiHibjd9Agr4uJkkTmOQ==/com.supercell.brawlstars-dg9mKz-z-zI8NLFgf6NfSQ==/base.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~migiHibjd9Agr4uJkkTmOQ==/com.supercell.brawlstars-dg9mKz-z-zI8NLFgf6NfSQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~migiHibjd9Agr4uJkkTmOQ==/com.supercell.brawlstars-dg9mKz-z-zI8NLFgf6NfSQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~migiHibjd9Agr4uJkkTmOQ==/com.supercell.brawlstars-dg9mKz-z-zI8NLFgf6NfSQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.517 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~migiHibjd9Agr4uJkkTmOQ==/com.supercell.brawlstars-dg9mKz-z-zI8NLFgf6NfSQ==/split_install_time_asset_pack.apk' with 1 weak references
+04-13 15:46:00.518 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~9KT4nE2Ds_44eibv_1-UfQ==/com.facebook.orca-keAIDUU3yR1gQPLHMHxlng==/base.apk' with 1 weak references
+04-13 15:46:00.518 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Y8n2_706zZB5V4EUNSppKA==/com.viki.android-WkGCaFsoDNfBfv2M3i0iPA==/base.apk' with 1 weak references
+04-13 15:46:00.518 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~AHJKgCn4HWINRVlLwF1iPw==/com.samsung.android.oneconnect-1HaBgrSaT1aFrtbCf7SzeA==/base.apk' with 1 weak references
+04-13 15:46:00.519 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rgfVMuFHkbb8FRDZVvePVg==/com.microsoft.copilot-t5edXOsMowVra3nUllzrIA==/base.apk' with 1 weak references
+04-13 15:46:00.519 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rgfVMuFHkbb8FRDZVvePVg==/com.microsoft.copilot-t5edXOsMowVra3nUllzrIA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.519 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rgfVMuFHkbb8FRDZVvePVg==/com.microsoft.copilot-t5edXOsMowVra3nUllzrIA==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.519 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rgfVMuFHkbb8FRDZVvePVg==/com.microsoft.copilot-t5edXOsMowVra3nUllzrIA==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.519 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/SecCalculator_R/SecCalculator_R.apk' with 1 weak references
+04-13 15:46:00.520 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~JlX_dYNayA0iaCPWlwk7tg==/com.teamviewer.quicksupport.market-NVqFO1eZ3nyI0uuhJpSBAQ==/base.apk' with 1 weak references
+04-13 15:46:00.520 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~JlX_dYNayA0iaCPWlwk7tg==/com.teamviewer.quicksupport.market-NVqFO1eZ3nyI0uuhJpSBAQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.520 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~JlX_dYNayA0iaCPWlwk7tg==/com.teamviewer.quicksupport.market-NVqFO1eZ3nyI0uuhJpSBAQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.520 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~JlX_dYNayA0iaCPWlwk7tg==/com.teamviewer.quicksupport.market-NVqFO1eZ3nyI0uuhJpSBAQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.520 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0Ljfpr9PN-58ZR-qIta0xg==/com.samsung.android.voc-Ppnb5qmqQTV-b5-CvVpEzA==/base.apk' with 1 weak references
+04-13 15:46:00.520 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~KdysRAX6uHh4wKL1eQJZDw==/com.sec.android.app.shealth-iFeVzuqk13rI3-8DVY5Mmg==/base.apk' with 1 weak references
+04-13 15:46:00.521 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~f4d9doeJiLPmtjZ8zA32eA==/com.phoenix.scarfall.free.fps.tps.battle.royale.combat.survival.shooting.battleground.war-0jauVaJHEyPEx5ajkB7GyQ==/base.apk' with 1 weak references
+04-13 15:46:00.522 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~gPIMQqc-BJlFXf3VHBC3gQ==/com.zzkko-h0O21ZdsdqHFanrJGaQBDQ==/base.apk' with 1 weak references
+04-13 15:46:00.522 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~gPIMQqc-BJlFXf3VHBC3gQ==/com.zzkko-h0O21ZdsdqHFanrJGaQBDQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.522 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~gPIMQqc-BJlFXf3VHBC3gQ==/com.zzkko-h0O21ZdsdqHFanrJGaQBDQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.522 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~XbX75KT4At0r82YeoDoVjw==/com.eyesthegame.eyes-QV23hAADoCslHrAG4wUt8w==/base.apk' with 1 weak references
+04-13 15:46:00.522 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~B1ve5m8E-kNz8J6e7f5F1w==/com.gamestar.perfectpiano-45cQUaMWH3rCWFczhxu6bQ==/base.apk' with 1 weak references
+04-13 15:46:00.522 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~B1ve5m8E-kNz8J6e7f5F1w==/com.gamestar.perfectpiano-45cQUaMWH3rCWFczhxu6bQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.522 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~B1ve5m8E-kNz8J6e7f5F1w==/com.gamestar.perfectpiano-45cQUaMWH3rCWFczhxu6bQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~B1ve5m8E-kNz8J6e7f5F1w==/com.gamestar.perfectpiano-45cQUaMWH3rCWFczhxu6bQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/KidsHome/KidsHome.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~_CXAF4ellYOxUJvzjVNXUQ==/com.bgm.gfx-36s6MtEBeJ4kfbRrU6lGqQ==/base.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~_CXAF4ellYOxUJvzjVNXUQ==/com.bgm.gfx-36s6MtEBeJ4kfbRrU6lGqQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~_CXAF4ellYOxUJvzjVNXUQ==/com.bgm.gfx-36s6MtEBeJ4kfbRrU6lGqQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~JX5NQpr_vjU1t2ZtmwZmvg==/com.Offs.WhoIAm.guess.who.is.the.character.monsters.edition-EsCPbWqsw3aulSTL3nZEoA==/base.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~JX5NQpr_vjU1t2ZtmwZmvg==/com.Offs.WhoIAm.guess.who.is.the.character.monsters.edition-EsCPbWqsw3aulSTL3nZEoA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~L8Ug_YwjXbM1cT7tgVo5eA==/com.kwalee.drawit-EmI8otq5t-cgweg94nKSbg==/base.apk' with 1 weak references
+04-13 15:46:00.523 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~L8Ug_YwjXbM1cT7tgVo5eA==/com.kwalee.drawit-EmI8otq5t-cgweg94nKSbg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.524 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~bZho0GNGI_OtlF-nO-5ZxA==/com.linkedin.android-ZaQTTvZHYGoTEinM7Ky6Og==/base.apk' with 1 weak references
+04-13 15:46:00.524 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~CK8eY3qqgpt0Za2HOJ_93w==/com.miniclip.eightballpool-6WGmlvx7YiNK488grQH90w==/base.apk' with 1 weak references
+04-13 15:46:00.524 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~bZho0GNGI_OtlF-nO-5ZxA==/com.linkedin.android-ZaQTTvZHYGoTEinM7Ky6Og==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.524 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~bZho0GNGI_OtlF-nO-5ZxA==/com.linkedin.android-ZaQTTvZHYGoTEinM7Ky6Og==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.524 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~bZho0GNGI_OtlF-nO-5ZxA==/com.linkedin.android-ZaQTTvZHYGoTEinM7Ky6Og==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.525 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~5ZvyH5_IFSEU8EKjJQ5geQ==/com.miniclip.carrom-0odNFISHE5yRBPSbmtnB4A==/base.apk' with 1 weak references
+04-13 15:46:00.525 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~5ZvyH5_IFSEU8EKjJQ5geQ==/com.miniclip.carrom-0odNFISHE5yRBPSbmtnB4A==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.525 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~CXhCw4_6EEGGK7-7PtDcjQ==/com.samsung.android.app.notes-DvUNyAuU7nC0LR6iu2HwiA==/base.apk' with 1 weak references
+04-13 15:46:00.526 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZe09hLPkjDcIoFOr-5psA==/com.samsung.android.app.spage-TgF0BlACTIfTLPK0TyN-OQ==/base.apk' with 1 weak references
+04-13 15:46:00.526 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~f73ee0iWfWdHLWgZyfkf5A==/com.tapblaze.pizzabusiness-4MNf8PaBItjQwD0akd7Kfg==/base.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~gJkw8kfqaaMKNKBxC9NwIA==/com.boosteroid.streaming-2OG36H5oL0bsS_WQLZuCTA==/base.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~gJkw8kfqaaMKNKBxC9NwIA==/com.boosteroid.streaming-2OG36H5oL0bsS_WQLZuCTA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~gJkw8kfqaaMKNKBxC9NwIA==/com.boosteroid.streaming-2OG36H5oL0bsS_WQLZuCTA==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~gJkw8kfqaaMKNKBxC9NwIA==/com.boosteroid.streaming-2OG36H5oL0bsS_WQLZuCTA==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~OluD7_wlTjO3LaeFkpxERQ==/com.google.android.apps.books-PsAa1Rvb5XRLDgL65Y034A==/base.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~OluD7_wlTjO3LaeFkpxERQ==/com.google.android.apps.books-PsAa1Rvb5XRLDgL65Y034A==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~OluD7_wlTjO3LaeFkpxERQ==/com.google.android.apps.books-PsAa1Rvb5XRLDgL65Y034A==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~OluD7_wlTjO3LaeFkpxERQ==/com.google.android.apps.books-PsAa1Rvb5XRLDgL65Y034A==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~EpqFF1nheiW3W1sKjHaacg==/com.nvidia.geforcenow-J4JhQ4fmJySIwZhN84NcAA==/base.apk' with 1 weak references
+04-13 15:46:00.527 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~EpqFF1nheiW3W1sKjHaacg==/com.nvidia.geforcenow-J4JhQ4fmJySIwZhN84NcAA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.528 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~EpqFF1nheiW3W1sKjHaacg==/com.nvidia.geforcenow-J4JhQ4fmJySIwZhN84NcAA==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.528 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~EpqFF1nheiW3W1sKjHaacg==/com.nvidia.geforcenow-J4JhQ4fmJySIwZhN84NcAA==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.528 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RKI0IbOEvkPNYI83ug1urA==/tv.pluto.android-Z-ris79CTPxCXbvP6hzvUA==/base.apk' with 1 weak references
+04-13 15:46:00.528 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RKI0IbOEvkPNYI83ug1urA==/tv.pluto.android-Z-ris79CTPxCXbvP6hzvUA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.528 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RKI0IbOEvkPNYI83ug1urA==/tv.pluto.android-Z-ris79CTPxCXbvP6hzvUA==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.528 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~RKI0IbOEvkPNYI83ug1urA==/tv.pluto.android-Z-ris79CTPxCXbvP6hzvUA==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.528 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~B6muEQGP-tY7LEiyEWs4Tw==/com.sandboxol.indiegame.bedwar-JHXTp7ATRXzmoXektVlstw==/base.apk' with 1 weak references
+04-13 15:46:00.529 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pW__Pc3rnU7PK3IQAP0rCA==/com.camerasideas.trimmer-hnlPuxGs1xNG7IFWjL1njw==/base.apk' with 1 weak references
+04-13 15:46:00.529 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Vhb0LRO0RwNIBMBgwaumGA==/com.apkgw.app-WSDjgnubMfZ0dmD04PjG4A==/base.apk' with 1 weak references
+04-13 15:46:00.529 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Vhb0LRO0RwNIBMBgwaumGA==/com.apkgw.app-WSDjgnubMfZ0dmD04PjG4A==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.529 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Vhb0LRO0RwNIBMBgwaumGA==/com.apkgw.app-WSDjgnubMfZ0dmD04PjG4A==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.529 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Vhb0LRO0RwNIBMBgwaumGA==/com.apkgw.app-WSDjgnubMfZ0dmD04PjG4A==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.529 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Rm0xgqQOBVWP6dei4HGCFA==/net.hackerbot.hbsiteapp-N01tpeRCuA7drFp1i-E8Ig==/base.apk' with 1 weak references
+04-13 15:46:00.529 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~4qdUp9K03wxLXmuTxtqwcA==/spoti.plus-kej7aFXNuQ_VQ-iVBihgMw==/base.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~CeeRpzlPOlu_zGPGFjm0zQ==/image.to.text.ocr-Bbr2SEEwWgCVl99Qom2xeQ==/base.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Kjzd-lYM4W5hhJB3Ru834w==/com.poolersoft.aimpool2-vxoGo6M5gaCPe4IFcuP9Vg==/base.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Kjzd-lYM4W5hhJB3Ru834w==/com.poolersoft.aimpool2-vxoGo6M5gaCPe4IFcuP9Vg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Kjzd-lYM4W5hhJB3Ru834w==/com.poolersoft.aimpool2-vxoGo6M5gaCPe4IFcuP9Vg==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Kjzd-lYM4W5hhJB3Ru834w==/com.poolersoft.aimpool2-vxoGo6M5gaCPe4IFcuP9Vg==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Kjzd-lYM4W5hhJB3Ru834w==/com.poolersoft.aimpool2-vxoGo6M5gaCPe4IFcuP9Vg==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~i4Q7e9F_sMmCt9Gz3ASRiQ==/com.patates.habal4-ATCnMSjZSHcJRMOc41EdPA==/base.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~i4Q7e9F_sMmCt9Gz3ASRiQ==/com.patates.habal4-ATCnMSjZSHcJRMOc41EdPA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~i4Q7e9F_sMmCt9Gz3ASRiQ==/com.patates.habal4-ATCnMSjZSHcJRMOc41EdPA==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~i4Q7e9F_sMmCt9Gz3ASRiQ==/com.patates.habal4-ATCnMSjZSHcJRMOc41EdPA==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~i4Q7e9F_sMmCt9Gz3ASRiQ==/com.patates.habal4-ATCnMSjZSHcJRMOc41EdPA==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~VJVrTX0vyTgDRjjLo5Y0uQ==/net.voicemod.soundboard-aij7kkhEOP8A08xegUpI4A==/base.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~VJVrTX0vyTgDRjjLo5Y0uQ==/net.voicemod.soundboard-aij7kkhEOP8A08xegUpI4A==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~VJVrTX0vyTgDRjjLo5Y0uQ==/net.voicemod.soundboard-aij7kkhEOP8A08xegUpI4A==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.530 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~VJVrTX0vyTgDRjjLo5Y0uQ==/net.voicemod.soundboard-aij7kkhEOP8A08xegUpI4A==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~VJVrTX0vyTgDRjjLo5Y0uQ==/net.voicemod.soundboard-aij7kkhEOP8A08xegUpI4A==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~qrU2B_KqtRbz2ciG7Wl-xg==/com.maps.locator.gps.gpstracker.phone-O0FxonyIKRJsR-DHohwacg==/base.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~qrU2B_KqtRbz2ciG7Wl-xg==/com.maps.locator.gps.gpstracker.phone-O0FxonyIKRJsR-DHohwacg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~qrU2B_KqtRbz2ciG7Wl-xg==/com.maps.locator.gps.gpstracker.phone-O0FxonyIKRJsR-DHohwacg==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~qrU2B_KqtRbz2ciG7Wl-xg==/com.maps.locator.gps.gpstracker.phone-O0FxonyIKRJsR-DHohwacg==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V_jTsjAVwqA22Kd821NBdQ==/com.movile.playkids.pkxd-KEu-5zwhBm9p__j_jlb2tw==/base.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V_jTsjAVwqA22Kd821NBdQ==/com.movile.playkids.pkxd-KEu-5zwhBm9p__j_jlb2tw==/split_UnityDataAssetPack.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V_jTsjAVwqA22Kd821NBdQ==/com.movile.playkids.pkxd-KEu-5zwhBm9p__j_jlb2tw==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1U0F60zY7wI7gdzaA7RYEg==/com.sneig.livedrama-2cmq8fI6zY7ewYoB9rFbqA==/base.apk' with 1 weak references
+04-13 15:46:00.531 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1U0F60zY7wI7gdzaA7RYEg==/com.sneig.livedrama-2cmq8fI6zY7ewYoB9rFbqA==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1U0F60zY7wI7gdzaA7RYEg==/com.sneig.livedrama-2cmq8fI6zY7ewYoB9rFbqA==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V3LC88li_t_QKQ8xRPn2YQ==/es.socialpoint.DragonCity-BXI4TSHbjfJ4YCZmbvcTOQ==/base.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V3LC88li_t_QKQ8xRPn2YQ==/es.socialpoint.DragonCity-BXI4TSHbjfJ4YCZmbvcTOQ==/split_android_asset_pack.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V3LC88li_t_QKQ8xRPn2YQ==/es.socialpoint.DragonCity-BXI4TSHbjfJ4YCZmbvcTOQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V3LC88li_t_QKQ8xRPn2YQ==/es.socialpoint.DragonCity-BXI4TSHbjfJ4YCZmbvcTOQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V3LC88li_t_QKQ8xRPn2YQ==/es.socialpoint.DragonCity-BXI4TSHbjfJ4YCZmbvcTOQ==/split_config.vi.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V3LC88li_t_QKQ8xRPn2YQ==/es.socialpoint.DragonCity-BXI4TSHbjfJ4YCZmbvcTOQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~WHKXwiP1fqdq64QpK_Waxg==/com.ultimategamestudio.mcpecenter.mods-reF3DeeQtJdli3mPIfBWRw==/base.apk' with 1 weak references
+04-13 15:46:00.532 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Pe2o5XFRnDNZ6SfHPbM-MQ==/com.king.candycrushsaga--iKGB-ZBWpAWBhdSku5cDw==/base.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~K5ZqQo7ZqYLcJWkAxWVbfA==/com.avidionmedia.iGun2-jCsfJb-nLgXub9SNWhVY-Q==/base.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~K5ZqQo7ZqYLcJWkAxWVbfA==/com.avidionmedia.iGun2-jCsfJb-nLgXub9SNWhVY-Q==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~K5ZqQo7ZqYLcJWkAxWVbfA==/com.avidionmedia.iGun2-jCsfJb-nLgXub9SNWhVY-Q==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~K5ZqQo7ZqYLcJWkAxWVbfA==/com.avidionmedia.iGun2-jCsfJb-nLgXub9SNWhVY-Q==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~K5ZqQo7ZqYLcJWkAxWVbfA==/com.avidionmedia.iGun2-jCsfJb-nLgXub9SNWhVY-Q==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~TzmQYyiIJsZOXb5heno03Q==/com.azure.authenticator-4t4MI6BAs4CAG5O9cg7cAQ==/base.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vzAxvkWoHGjRcDbY5VdtJw==/com.screenmirrorapp-nng8EReF9Xo0_-SPFYqeCQ==/base.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vzAxvkWoHGjRcDbY5VdtJw==/com.screenmirrorapp-nng8EReF9Xo0_-SPFYqeCQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vzAxvkWoHGjRcDbY5VdtJw==/com.screenmirrorapp-nng8EReF9Xo0_-SPFYqeCQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.533 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~uCZmtm_8eXf3tG1Bj1WGfQ==/com.patates.falafel-ibjWMCcEgCqdQuyrRsGsPw==/base.apk' with 1 weak references
+04-13 15:46:00.534 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~7efqJ9kJfFxHdCi7gz3omg==/com.wejoy.weplay-plxc8lwo9ol0gQDAJFx5uw==/base.apk' with 1 weak references
+04-13 15:46:00.534 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~7efqJ9kJfFxHdCi7gz3omg==/com.wejoy.weplay-plxc8lwo9ol0gQDAJFx5uw==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.534 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~7efqJ9kJfFxHdCi7gz3omg==/com.wejoy.weplay-plxc8lwo9ol0gQDAJFx5uw==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.534 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~7efqJ9kJfFxHdCi7gz3omg==/com.wejoy.weplay-plxc8lwo9ol0gQDAJFx5uw==/split_wepie_asset_pack.apk' with 1 weak references
+04-13 15:46:00.534 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~U7aydrkn3_vcds8KLdTFag==/com.aseemsalim.puzzlesolver.rcs-GdEU9ar03xNn8747idMVZg==/base.apk' with 1 weak references
+04-13 15:46:00.534 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~U7aydrkn3_vcds8KLdTFag==/com.aseemsalim.puzzlesolver.rcs-GdEU9ar03xNn8747idMVZg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.534 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~U7aydrkn3_vcds8KLdTFag==/com.aseemsalim.puzzlesolver.rcs-GdEU9ar03xNn8747idMVZg==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~bRariPIlZxcFJp85o4tVJw==/com.Psyonix.RL2D-ikcJxr8SPU8E3S5Tfj--Vg==/base.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~kB93UucSgcZhUUkeUBrWPQ==/gg.manuelita.freesensis-rFge7RP2JkWRmmqDHEf2Iw==/base.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~kB93UucSgcZhUUkeUBrWPQ==/gg.manuelita.freesensis-rFge7RP2JkWRmmqDHEf2Iw==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~kB93UucSgcZhUUkeUBrWPQ==/gg.manuelita.freesensis-rFge7RP2JkWRmmqDHEf2Iw==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V0LnYJ27tJ9Zyhu9ZKEl4A==/com.bpmobile.iscanner.free-ZRI9KK_pvTCUdgPf8KJ5Jw==/base.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V0LnYJ27tJ9Zyhu9ZKEl4A==/com.bpmobile.iscanner.free-ZRI9KK_pvTCUdgPf8KJ5Jw==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~V0LnYJ27tJ9Zyhu9ZKEl4A==/com.bpmobile.iscanner.free-ZRI9KK_pvTCUdgPf8KJ5Jw==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vyCm5zfAC1vjXEJ8UlLMZA==/com.tocaboca.tocahairsalon4-AmHf1YaDi0M_i9EynS5jbQ==/base.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vyCm5zfAC1vjXEJ8UlLMZA==/com.tocaboca.tocahairsalon4-AmHf1YaDi0M_i9EynS5jbQ==/split_UnityDataAssetPack.apk' with 1 weak references
+04-13 15:46:00.535 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vyCm5zfAC1vjXEJ8UlLMZA==/com.tocaboca.tocahairsalon4-AmHf1YaDi0M_i9EynS5jbQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.536 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~E6N89Kp2fSBVEZhbirJ5OQ==/io.supercent.pizzaidle-_lN5vXWwk1ZUbBNcBVKhzQ==/base.apk' with 1 weak references
+04-13 15:46:00.536 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~wPcUkkyd-m1RbDSghc4-Tg==/com.sandboxol.indiegame.skywar-B7L0nGwyaLCmBAyWN9j3lg==/base.apk' with 1 weak references
+04-13 15:46:00.536 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~wPcUkkyd-m1RbDSghc4-Tg==/com.sandboxol.indiegame.skywar-B7L0nGwyaLCmBAyWN9j3lg==/split_assetspack.apk' with 1 weak references
+04-13 15:46:00.536 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~wPcUkkyd-m1RbDSghc4-Tg==/com.sandboxol.indiegame.skywar-B7L0nGwyaLCmBAyWN9j3lg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.536 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~wPcUkkyd-m1RbDSghc4-Tg==/com.sandboxol.indiegame.skywar-B7L0nGwyaLCmBAyWN9j3lg==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.536 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~wPcUkkyd-m1RbDSghc4-Tg==/com.sandboxol.indiegame.skywar-B7L0nGwyaLCmBAyWN9j3lg==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.537 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~it12DZUH3C_CemH-oLcsRA==/com.SHgames.StickmanTheFlash-1yn9WoXg_6vatiw6O6Ikgw==/base.apk' with 1 weak references
+04-13 15:46:00.537 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~i6LjdOtDw3am1_g0GhoywA==/app.rvx.android.youtube-cu1T6puaW_aIeTND0BCXeA==/base.apk' with 1 weak references
+04-13 15:46:00.537 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~hojfPxa6OCxwTul6W0OahA==/com.bshowinc.gfxtool-miQGXfbpQpgqER2h8XbWCQ==/base.apk' with 1 weak references
+04-13 15:46:00.537 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~hojfPxa6OCxwTul6W0OahA==/com.bshowinc.gfxtool-miQGXfbpQpgqER2h8XbWCQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.537 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~hojfPxa6OCxwTul6W0OahA==/com.bshowinc.gfxtool-miQGXfbpQpgqER2h8XbWCQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~tbiBaFpXt840t-oeMGMTSQ==/com.igg.android.originoltzygm-OdMutH0ckFccQJujKVZ7Tw==/base.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~_C-46SLXfVNTnTf2vZnUJw==/com.jeffprod.cubesolver-5BmWvTfcBmEdwTmXDsRMWQ==/base.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~_C-46SLXfVNTnTf2vZnUJw==/com.jeffprod.cubesolver-5BmWvTfcBmEdwTmXDsRMWQ==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~_C-46SLXfVNTnTf2vZnUJw==/com.jeffprod.cubesolver-5BmWvTfcBmEdwTmXDsRMWQ==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~_C-46SLXfVNTnTf2vZnUJw==/com.jeffprod.cubesolver-5BmWvTfcBmEdwTmXDsRMWQ==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~LP1yp79-CevOW-P8mAtZtg==/com.nomonkeys.ballblast-2zggq-p0gGizAVNDu9tZDg==/base.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~18CSIyN7_250XAS-D4SU2A==/com.google.apkgw-7dq356m-pS6kyiFFPKogiQ==/base.apk' with 1 weak references
+04-13 15:46:00.538 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Ra-m0P0dBLaQ0m6Edl8J0A==/com.google.earth-GnZETgI-o0Gjf0c66zrT0w==/base.apk' with 1 weak references
+04-13 15:46:00.539 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Ra-m0P0dBLaQ0m6Edl8J0A==/com.google.earth-GnZETgI-o0Gjf0c66zrT0w==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.539 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~usQGooRj6QCpvqUTi0BrYQ==/aim.pool.eight.ball.mood-mvQsS0-g9YDU_CpobW9Wlg==/base.apk' with 1 weak references
+04-13 15:46:00.539 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~03Xv3ws56ThElxoi6nga4g==/com.microsoft.teams-oAa6TCZw6fVgnHpXXgx-Aw==/base.apk' with 1 weak references
+04-13 15:46:00.539 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~03Xv3ws56ThElxoi6nga4g==/com.microsoft.teams-oAa6TCZw6fVgnHpXXgx-Aw==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.539 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~03Xv3ws56ThElxoi6nga4g==/com.microsoft.teams-oAa6TCZw6fVgnHpXXgx-Aw==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.539 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~03Xv3ws56ThElxoi6nga4g==/com.microsoft.teams-oAa6TCZw6fVgnHpXXgx-Aw==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~UgUqaPsjUh3mQkJ34bB4VA==/com.snapchat.android-V6-tWhFe_yNaPM-kdcKYGw==/base.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~UgUqaPsjUh3mQkJ34bB4VA==/com.snapchat.android-V6-tWhFe_yNaPM-kdcKYGw==/split_bloops_dynamic_sdk.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~UgUqaPsjUh3mQkJ34bB4VA==/com.snapchat.android-V6-tWhFe_yNaPM-kdcKYGw==/split_bloops_dynamic_sdk.config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~UgUqaPsjUh3mQkJ34bB4VA==/com.snapchat.android-V6-tWhFe_yNaPM-kdcKYGw==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~UgUqaPsjUh3mQkJ34bB4VA==/com.snapchat.android-V6-tWhFe_yNaPM-kdcKYGw==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~UgUqaPsjUh3mQkJ34bB4VA==/com.snapchat.android-V6-tWhFe_yNaPM-kdcKYGw==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~O1QNRwHIS4R9d5pCrXwaTw==/com.CurveAnimation.LiarsBar-DkS6lDW0TJkRkJm39SujtA==/base.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~O1QNRwHIS4R9d5pCrXwaTw==/com.CurveAnimation.LiarsBar-DkS6lDW0TJkRkJm39SujtA==/split_UnityDataAssetPack.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~O1QNRwHIS4R9d5pCrXwaTw==/com.CurveAnimation.LiarsBar-DkS6lDW0TJkRkJm39SujtA==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6kBBoP41VfjIwv5OQCslKg==/teavideo.tvplayer.videoallformat-OBGj2wcc-PaInlYIDnLXJg==/base.apk' with 1 weak references
+04-13 15:46:00.540 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6kBBoP41VfjIwv5OQCslKg==/teavideo.tvplayer.videoallformat-OBGj2wcc-PaInlYIDnLXJg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.541 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6kBBoP41VfjIwv5OQCslKg==/teavideo.tvplayer.videoallformat-OBGj2wcc-PaInlYIDnLXJg==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.541 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6kBBoP41VfjIwv5OQCslKg==/teavideo.tvplayer.videoallformat-OBGj2wcc-PaInlYIDnLXJg==/split_config.fr.apk' with 1 weak references
+04-13 15:46:00.541 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6kBBoP41VfjIwv5OQCslKg==/teavideo.tvplayer.videoallformat-OBGj2wcc-PaInlYIDnLXJg==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.541 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~jNQ_EJyAbxxya0ev5q69Zg==/org.nixgame.ruler-wBk5PEDhronmdiYtur_Flg==/base.apk' with 1 weak references
+04-13 15:46:00.541 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~jNQ_EJyAbxxya0ev5q69Zg==/org.nixgame.ruler-wBk5PEDhronmdiYtur_Flg==/split_config.arm64_v8a.apk' with 1 weak references
+04-13 15:46:00.541 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~jNQ_EJyAbxxya0ev5q69Zg==/org.nixgame.ruler-wBk5PEDhronmdiYtur_Flg==/split_config.en.apk' with 1 weak references
+04-13 15:46:00.541 11504 11526 W om.lulu.lulubox: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~jNQ_EJyAbxxya0ev5q69Zg==/org.nixgame.ruler-wBk5PEDhronmdiYtur_Flg==/split_config.xxhdpi.apk' with 1 weak references
+04-13 15:46:00.634 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: ViewPostIme pointer 0
+04-13 15:46:00.721 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: ViewPostIme pointer 1
+04-13 15:46:00.754 11504 11589 W SQLiteLog: (28) double-quoted string literal: "
+04-13 15:46:00.754 11504 11589 W SQLiteLog: (28) double-quoted string literal: "D6948158B5D104B0DF02B5193802A49B"
+04-13 15:46:00.788 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: handleWindowFocusChanged: 0 0 call from android.view.ViewRootImpl.-$$Nest$mhandleWindowFocusChanged:0
+04-13 15:46:00.789 11504 11504 I ImeFocusController: onPreWindowFocus: skipped, hasWindowFocus=false mHasImeFocus=true
+04-13 15:46:00.789 11504 11504 I ImeFocusController: onPostWindowFocus: skipped, hasWindowFocus=false mHasImeFocus=true
+04-13 15:46:00.803 11504 11695 I gralloc4: @set_metadata: update dataspace from GM (0x00000000 -> 0x08010000)
+04-13 15:46:00.896 11504 11504 D InputTransport: Input channel destroyed: 'ClientS', fd=408
+04-13 15:46:01.130 11504 12114 E AppUpdate: need retry resCode=502 this=url=http://iupdateplf.duowan.com/report?r=999998&n=927dedfaab2a761eca334fff4e99f780&guid=adede9b9-eaab-4305-80c6-eb6c22ce855a&s=0&sv=6.2.2&f=1&scode=100&pid=virtualgame-android&t=20250413034600&uinfo_mc=official&uinfo_mb=samsung&uinfo_mm=SM-A165F&uinfo_ov=14 mRetryCount=0 mBackupUrls=null
+04-13 15:46:02.236 11504 11610 I crashsdk: crashsdk uploading logs
+04-13 15:46:02.763 11504 11675 I FA      : Application backgrounded at: timestamp_millis: 1744548360761
+04-13 15:46:03.234 11504 11761 W Settings: Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+04-13 15:46:07.235 11504 11504 I DecorView: setWindowBackground: isPopOver=false color=0 d=android.graphics.drawable.ColorDrawable@702ed98
+04-13 15:46:07.236 11504 11504 I InsetsSourceConsumer: applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.lulu.lulubox/com.lulu.lulubox.main.ui.GameDetailActivity
+04-13 15:46:07.237 11504 11504 I InsetsSourceConsumer: applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.lulu.lulubox/com.lulu.lulubox.main.ui.GameDetailActivity
+04-13 15:46:07.260 11504 11629 D GslbSdk-1.1.7-all-lulubox: beginNetworkMonitor...
+04-13 15:46:07.260 11504 11629 D GslbSdk-1.1.7-all-lulubox: beginTTLMonitor...
+04-13 15:46:07.261 11504 11629 D GslbSdk-1.1.7-all-lulubox: beginQualityMonitor...
+04-13 15:46:07.261 11504 11629 D GslbSdk-1.1.7-all-lulubox: beginHijackMonitor...
+04-13 15:46:07.261 11504 11504 I crashsdk: Unexp log not enabled, skip update unexp info!
+04-13 15:46:07.272 11504 11675 E FA      : Name must start with a letter. Type, name: event, 10001
+04-13 15:46:07.272 11504 11675 E FA      : Invalid public event name. Event will not be logged (FE): 10001
+04-13 15:46:07.273 11504 11627 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [lulubox.com, q-dynamic.lulubox.com, q-www.lulubox.com, www.lulubox.com, api.lulubox.com, cdn.lulubox.com, cdn1.lulubox.com, iupdateplf.lulubox.com, updateplftest.lulubox.com, iapipubless.lulubox.com], serverIp: 80.225.202.73, is_https: false, httpsLevel: 0
+04-13 15:46:07.273 11504 11627 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=lulubox.com,q-dynamic.lulubox.com,q-www.lulubox.com,www.lulubox.com,api.lulubox.com,cdn.lulubox.com,cdn1.lulubox.com,iupdateplf.lulubox.com,updateplftest.lulubox.com,iapipubless.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:07.274 11504 11589 W SQLiteLog: (28) double-quoted string literal: "D6948158B5D104B0DF02B5193802A49B"
+04-13 15:46:07.274 11504 11589 W SQLiteLog: (28) double-quoted string literal: ""
+04-13 15:46:07.274 11504 11589 W SQLiteLog: (28) double-quoted string literal: "D6948158B5D104B0DF02B5193802A49B"
+04-13 15:46:07.274 11504 11589 W SQLiteLog: (28) double-quoted string literal: "-1"
+04-13 15:46:07.275 11504 11970 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [lulubox.com, q-dynamic.lulubox.com, q-www.lulubox.com, www.lulubox.com, api.lulubox.com, cdn.lulubox.com, cdn1.lulubox.com, iupdateplf.lulubox.com, updateplftest.lulubox.com, iapipubless.lulubox.com], serverIp: 141.148.206.227, is_https: false, httpsLevel: 0
+04-13 15:46:07.275 11504 11970 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=lulubox.com,q-dynamic.lulubox.com,q-www.lulubox.com,www.lulubox.com,api.lulubox.com,cdn.lulubox.com,cdn1.lulubox.com,iupdateplf.lulubox.com,updateplftest.lulubox.com,iapipubless.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:07.276 11504 11504 I BLASTBufferQueue_Java: update, w= 1080 h= 2340 mName = ViewRootImpl@1b7846d[GameDetailActivity] mNativeObject= 0xf629b900 sc.mNativeObject= 0xf0fed560 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3017 android.view.ViewRootImpl.relayoutWindow:10131 android.view.ViewRootImpl.performTraversals:4110 android.view.ViewRootImpl.doTraversal:3288 android.view.ViewRootImpl$TraversalRunnable.run:11344 android.view.Choreographer$CallbackRecord.run:1690 
+04-13 15:46:07.276 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=true req=(1080,2340)0 dur=0 res=0x0 s={true 0x825c0000} ch=false seqId=0
+04-13 15:46:07.281 11504 11971 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [lulubox.com, q-dynamic.lulubox.com, q-www.lulubox.com, www.lulubox.com, api.lulubox.com, cdn.lulubox.com, cdn1.lulubox.com, iupdateplf.lulubox.com, updateplftest.lulubox.com, iapipubless.lulubox.com], serverIp: 43.129.59.219, is_https: false, httpsLevel: 0
+04-13 15:46:07.282 11504 11971 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=lulubox.com,q-dynamic.lulubox.com,q-www.lulubox.com,www.lulubox.com,api.lulubox.com,cdn.lulubox.com,cdn1.lulubox.com,iupdateplf.lulubox.com,updateplftest.lulubox.com,iapipubless.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:07.283 11504 11504 W View    : requestLayout() improperly called by android.widget.TextView{225d557 V.ED..... ......ID 142,8-604,58 #7f090196 app:id/item_share_whatapp_tv_title} during layout: running second layout pass
+04-13 15:46:07.283 11504 11504 W View    : requestLayout() improperly called by android.widget.TextView{9668844 V.ED..... ......ID 142,65-897,126 #7f090195 app:id/item_share_whatapp_tv_desc} during layout: running second layout pass
+04-13 15:46:07.285 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: registerCallbackForPendingTransactions
+04-13 15:46:07.287 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: handleWindowFocusChanged: 1 0 call from android.view.ViewRootImpl.-$$Nest$mhandleWindowFocusChanged:0
+04-13 15:46:07.287 11504 11504 D ViewRootImpl@1b7846d[GameDetailActivity]: mThreadedRenderer.initializeIfNeeded()#2 mSurface={isValid=true 0x825c0000}
+04-13 15:46:07.288 11504 11504 D InputMethodManagerUtils: startInputInner - Id : 0
+04-13 15:46:07.288 11504 11504 I InputMethodManager: startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+04-13 15:46:07.288 11504 12304 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=updateplf.duowan.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:07.303 11504 11921 I ViewRootImpl@1b7846d[GameDetailActivity]: mWNT: t=0xf62cd360 mBlastBufferQueue=0xf629b900 fn= 50 mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$6.onFrameDraw:5635 android.view.ViewRootImpl$2.onFrameDraw:2146 android.view.ThreadedRenderer$1.onFrameDraw:792 
+04-13 15:46:07.307 11504 11695 I gralloc4: @set_metadata: update dataspace from GM (0x00000000 -> 0x08010000)
+04-13 15:46:07.308 11504 11504 I InsetsSourceConsumer: applyRequestedVisibilityToControl: visible=false, type=ime, host=com.lulu.lulubox/com.lulu.lulubox.main.ui.GameDetailActivity
+04-13 15:46:07.324 11504 11695 I gralloc4: @set_metadata: update dataspace from GM (0x00000000 -> 0x08010000)
+04-13 15:46:07.672 11504 11627 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:07.681 11504 11970 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:07.687 11504 12304 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:07.910 11504 11971 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:08.432 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: ViewPostIme key 0
+04-13 15:46:08.432 11504 11504 D Activity: onKeyDown(KEYCODE_BACK)
+04-13 15:46:08.496 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: ViewPostIme key 1
+04-13 15:46:08.496 11504 11504 D Activity: onKeyUp(KEYCODE_BACK) isTracking()=true isCanceled()=false hasCallback=false
+04-13 15:46:08.508 11504 11589 W SQLiteLog: (28) double-quoted string literal: "
+04-13 15:46:08.508 11504 11589 W SQLiteLog: (28) double-quoted string literal: "D6948158B5D104B0DF02B5193802A49B"
+04-13 15:46:08.519 11504 11504 I ViewRootImpl@60edca2[MainActivity]: handleAppVisibility mAppVisible = false visible = true
+04-13 15:46:08.519 11504 11504 I ViewRootImpl@60edca2[MainActivity]: stopped(false) old = true
+04-13 15:46:08.519 11504 11504 D ViewRootImpl@60edca2[MainActivity]: WindowStopped on com.lulu.lulubox/com.lulu.lulubox.main.ui.MainActivity set to false
+04-13 15:46:08.519 11504 11504 I crashsdk: Unexp log not enabled, skip update unexp info!
+04-13 15:46:08.530 11504 11971 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [cdn.lulubox.com], serverIp: 141.148.206.227, is_https: false, httpsLevel: 0
+04-13 15:46:08.530 11504 11971 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=cdn.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:08.531 11504 11970 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [cdn.lulubox.com], serverIp: 43.129.63.244, is_https: false, httpsLevel: 0
+04-13 15:46:08.531 11504 11970 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=cdn.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:08.532 11504 11626 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [cdn.lulubox.com], serverIp: 80.225.202.73, is_https: false, httpsLevel: 0
+04-13 15:46:08.532 11504 11626 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=cdn.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:08.537 11504 11675 E FA      : Name must start with a letter. Type, name: event, 10002
+04-13 15:46:08.537 11504 11675 E FA      : Invalid public event name. Event will not be logged (FE): 10002
+04-13 15:46:08.537 11504 11675 E FA      : Name must start with a letter. Type, name: event, 10002
+04-13 15:46:08.537 11504 11675 E FA      : Invalid public event name. Event will not be logged (FE): 10002
+04-13 15:46:08.539 11504 11589 W SQLiteLog: (28) double-quoted string literal: "D6948158B5D104B0DF02B5193802A49B"
+04-13 15:46:08.539 11504 11589 W SQLiteLog: (28) double-quoted string literal: ""
+04-13 15:46:08.539 11504 11589 W SQLiteLog: (28) double-quoted string literal: "D6948158B5D104B0DF02B5193802A49B"
+04-13 15:46:08.539 11504 11589 W SQLiteLog: (28) double-quoted string literal: "-1"
+04-13 15:46:08.547 11504 11504 D BufferQueueConsumer: [](id:2cf000000004,api:0,p:-1,c:11504) connect: controlledByApp=false
+04-13 15:46:08.547 11504 11504 I BLASTBufferQueue_Java: new BLASTBufferQueue, mName= ViewRootImpl@60edca2[MainActivity] mNativeObject= 0xf6297bc0 sc.mNativeObject= 0xf5fc1e80 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3028 android.view.ViewRootImpl.relayoutWindow:10131 android.view.ViewRootImpl.performTraversals:4110 android.view.ViewRootImpl.doTraversal:3288 android.view.ViewRootImpl$TraversalRunnable.run:11344 android.view.Choreographer$CallbackRecord.run:1690 android.view.Choreographer$CallbackRecord.run:1699 android.view.Choreographer.doCallbacks:1154 android.view.Choreographer.doFrame:1080 android.view.Choreographer$FrameDisplayEventReceiver.run:1647 
+04-13 15:46:08.547 11504 11504 I BLASTBufferQueue_Java: update, w= 1080 h= 2340 mName = ViewRootImpl@60edca2[MainActivity] mNativeObject= 0xf6297bc0 sc.mNativeObject= 0xf5fc1e80 format= -3 caller= android.graphics.BLASTBufferQueue.<init>:89 android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3028 android.view.ViewRootImpl.relayoutWindow:10131 android.view.ViewRootImpl.performTraversals:4110 android.view.ViewRootImpl.doTraversal:3288 android.view.ViewRootImpl$TraversalRunnable.run:11344 
+04-13 15:46:08.547 11504 11504 I ViewRootImpl@60edca2[MainActivity]: Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)0 dur=16 res=0x403 s={true 0xf1c82000} ch=true seqId=0
+04-13 15:46:08.548 11504 11504 D ViewRootImpl@60edca2[MainActivity]: mThreadedRenderer.initialize() mSurface={isValid=true 0xf1c82000} hwInitialized=true
+04-13 15:46:08.548 11504 11504 D ViewRootImpl@60edca2[MainActivity]: reportNextDraw android.view.ViewRootImpl.performTraversals:4718 android.view.ViewRootImpl.doTraversal:3288 android.view.ViewRootImpl$TraversalRunnable.run:11344 android.view.Choreographer$CallbackRecord.run:1690 android.view.Choreographer$CallbackRecord.run:1699 
+04-13 15:46:08.548 11504 11504 I ViewRootImpl@60edca2[MainActivity]: Setup new sync=wmsSync-ViewRootImpl@60edca2[MainActivity]#10
+04-13 15:46:08.548 11504 11504 I ViewRootImpl@60edca2[MainActivity]: Creating new active sync group ViewRootImpl@60edca2[MainActivity]#11
+04-13 15:46:08.549 11504 11504 I ViewRootImpl@60edca2[MainActivity]: registerCallbacksForSync syncBuffer=false
+04-13 15:46:08.552 11504 11921 I ViewRootImpl@60edca2[MainActivity]: Received frameDrawingCallback syncResult=0 frameNum=1.
+04-13 15:46:08.552 11504 11921 I ViewRootImpl@60edca2[MainActivity]: mWNT: t=0xf0efc880 mBlastBufferQueue=0xf6297bc0 fn= 1 mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$8.onFrameDraw:13841 android.view.ThreadedRenderer$1.onFrameDraw:792 <bottom of call stack> 
+04-13 15:46:08.552 11504 11921 I ViewRootImpl@60edca2[MainActivity]: Setting up sync and frameCommitCallback
+04-13 15:46:08.556 11504 11695 D BLASTBufferQueue: [ViewRootImpl@60edca2[MainActivity]#4](f:0,a:0) onFrameAvailable the first frame is available
+04-13 15:46:08.557 11504 11695 D BLASTBufferQueue: [ViewRootImpl@60edca2[MainActivity]#4](f:0,a:1) acquireNextBufferLocked size=1080x2340 mFrameNumber=1 applyTransaction=true mTimestamp=105126510025188(auto) mPendingTransactions.size=0 graphicBufferId=49409303773200 transform=0
+04-13 15:46:08.557 11504 11695 I ViewRootImpl@60edca2[MainActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true
+04-13 15:46:08.558 11504 11504 I ViewRootImpl@60edca2[MainActivity]: reportDrawFinished seqId=0
+04-13 15:46:08.560 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: handleWindowFocusChanged: 0 0 call from android.view.ViewRootImpl.-$$Nest$mhandleWindowFocusChanged:0
+04-13 15:46:08.560 11504 11504 I ImeFocusController: onPreWindowFocus: skipped, hasWindowFocus=false mHasImeFocus=true
+04-13 15:46:08.560 11504 11504 I ImeFocusController: onPostWindowFocus: skipped, hasWindowFocus=false mHasImeFocus=true
+04-13 15:46:08.564 11504 11504 I InsetsSourceConsumer: applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.lulu.lulubox/com.lulu.lulubox.main.ui.MainActivity
+04-13 15:46:08.565 11504 11504 I InsetsSourceConsumer: applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.lulu.lulubox/com.lulu.lulubox.main.ui.MainActivity
+04-13 15:46:08.566 11504 11695 I gralloc4: @set_metadata: update dataspace from GM (0x00000000 -> 0x08010000)
+04-13 15:46:08.581 11504 11725 D ConnectivityManager: StackLog: [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4709)] [android.net.ConnectivityManager.registerDefaultNetworkCallbackForUid(ConnectivityManager.java:5433)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5400)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5374)] [z1.kh.d(NetworkStateTracker.java:88)] [z1.kg.a(ConstraintTracker.java:71)] [z1.jv.a(ConstraintController.java:99)] [z1.js.a(WorkConstraintsTracker.java:106)] [z1.jn.a(GreedyScheduler.java:163)] [androidx.work.impl.f.a(Schedulers.java:117)] [androidx.work.impl.utils.b.c(EnqueueRunnable.java:134)] [androidx.work.impl.utils.b.run(EnqueueRunnable.java:95)] [androidx.work.impl.utils.i$a.run(SerialExecutor.java:91)] [java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)] [java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)] [java.lang.Thread.run(Thread.java:1012)]
+04-13 15:46:08.590 11504 11504 I ViewRootImpl@60edca2[MainActivity]: handleWindowFocusChanged: 1 0 call from android.view.ViewRootImpl.-$$Nest$mhandleWindowFocusChanged:0
+04-13 15:46:08.590 11504 11504 D ViewRootImpl@60edca2[MainActivity]: mThreadedRenderer.initializeIfNeeded()#2 mSurface={isValid=true 0xf1c82000}
+04-13 15:46:08.591 11504 11504 D InputMethodManagerUtils: startInputInner - Id : 0
+04-13 15:46:08.591 11504 11504 I InputMethodManager: startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+04-13 15:46:08.601 11504 11504 I InsetsSourceConsumer: applyRequestedVisibilityToControl: visible=false, type=ime, host=com.lulu.lulubox/com.lulu.lulubox.main.ui.MainActivity
+04-13 15:46:08.602 11504 11532 I ViewRootImpl@60edca2[MainActivity]: Resizing android.view.ViewRootImpl@fc79aa0: frame = [0,0][1080,2340] reportDraw = false forceLayout = false syncSeqId = -1
+04-13 15:46:08.602 11504 11504 I ViewRootImpl@60edca2[MainActivity]: handleResized, msg = 4 frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} forceNextWindowRelayout=false displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false
+04-13 15:46:08.615 11504 11740 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=79657aed-de67-4bb3-82fd-0954814c3111, tags={ CrashesReportWorkManagerService, com.appnext.core.crashes.CrashesReportWorkManagerService } ]
+04-13 15:46:08.615 11504 11740 I WM-WorkerWrapper: Setting status to enqueued for 83c191db-5439-41f7-adee-80b2be6b2c78
+04-13 15:46:08.616 11504 11504 D ConnectivityManager: StackLog: [android.net.ConnectivityManager.unregisterNetworkCallback(ConnectivityManager.java:5543)] [z1.kh.e(NetworkStateTracker.java:111)] [z1.kg.b(ConstraintTracker.java:86)] [z1.jv.a(ConstraintController.java:97)] [z1.js.a(WorkConstraintsTracker.java:106)] [z1.jn.b(GreedyScheduler.java:224)] [z1.jn.a(GreedyScheduler.java:210)] [androidx.work.impl.d.a(Processor.java:302)] [androidx.work.impl.d$a.run(Processor.java:375)]
+04-13 15:46:08.628 11504 11740 D ConnectivityManager: StackLog: [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4709)] [android.net.ConnectivityManager.registerDefaultNetworkCallbackForUid(ConnectivityManager.java:5433)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5400)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5374)] [z1.kh.d(NetworkStateTracker.java:88)] [z1.kg.a(ConstraintTracker.java:71)] [z1.jv.a(ConstraintController.java:99)] [z1.js.a(WorkConstraintsTracker.java:106)] [z1.jn.a(GreedyScheduler.java:163)] [androidx.work.impl.f.a(Schedulers.java:117)] [androidx.work.impl.k.b(WorkerWrapper.java:362)] [androidx.work.impl.k$2.run(WorkerWrapper.java:318)] [androidx.work.impl.utils.i$a.run(SerialExecutor.java:91)] [java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)] [java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)] [java.lang.Thread.run(Thread.java:1012)]
+04-13 15:46:08.640 11504 11725 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=83c191db-5439-41f7-adee-80b2be6b2c78, tags={ CrashesReportWorkManagerService, com.appnext.core.crashes.CrashesReportWorkManagerService } ]
+04-13 15:46:08.641 11504 11504 D ConnectivityManager: StackLog: [android.net.ConnectivityManager.unregisterNetworkCallback(ConnectivityManager.java:5543)] [z1.kh.e(NetworkStateTracker.java:111)] [z1.kg.b(ConstraintTracker.java:86)] [z1.jv.a(ConstraintController.java:97)] [z1.js.a(WorkConstraintsTracker.java:106)] [z1.jn.b(GreedyScheduler.java:224)] [z1.jn.a(GreedyScheduler.java:210)] [androidx.work.impl.d.a(Processor.java:302)] [androidx.work.impl.d$a.run(Processor.java:375)]
+04-13 15:46:08.728 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: handleAppVisibility mAppVisible = true visible = false
+04-13 15:46:08.731 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: destroyHardwareResources: Callers=android.view.ViewRootImpl.performTraversals:3932 android.view.ViewRootImpl.doTraversal:3288 android.view.ViewRootImpl$TraversalRunnable.run:11344 android.view.Choreographer$CallbackRecord.run:1690 android.view.Choreographer$CallbackRecord.run:1699 android.view.Choreographer.doCallbacks:1154 android.view.Choreographer.doFrame:1080 android.view.Choreographer$FrameDisplayEventReceiver.run:1647 android.os.Handler.handleCallback:958 android.os.Handler.dispatchMessage:99 
+04-13 15:46:08.739 11504 11504 D BLASTBufferQueue: [ViewRootImpl@1b7846d[GameDetailActivity]#3](f:0,a:1) destructor()
+04-13 15:46:08.739 11504 11504 D BufferQueueConsumer: [ViewRootImpl@1b7846d[GameDetailActivity]#3(BLAST Consumer)3](id:2cf000000003,api:0,p:-1,c:11504) disconnect
+04-13 15:46:08.740 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)8 dur=6 res=0x402 s={false 0x0} ch=true seqId=0
+04-13 15:46:08.740 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: stopped(true) old = false
+04-13 15:46:08.740 11504 11504 D ViewRootImpl@1b7846d[GameDetailActivity]: WindowStopped on com.lulu.lulubox/com.lulu.lulubox.main.ui.GameDetailActivity set to true
+04-13 15:46:08.746 11504 11504 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda19@ed4fa69
+04-13 15:46:08.746 11504 11504 I ViewRootImpl@1b7846d[GameDetailActivity]: dispatchDetachedFromWindow
+04-13 15:46:08.750 11504 11504 D InputTransport: Input channel destroyed: '8ceb3d7', fd=387
+04-13 15:46:09.001 11504 11626 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:09.007 11504 11971 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:09.161 11504 11589 W SQLiteLog: (28) double-quoted string literal: "
+04-13 15:46:09.162 11504 11589 W SQLiteLog: (28) double-quoted string literal: "D6948158B5D104B0DF02B5193802A49B"
+04-13 15:46:09.170 11504 11504 I ViewRootImpl@60edca2[MainActivity]: handleWindowFocusChanged: 0 0 call from android.view.ViewRootImpl.-$$Nest$mhandleWindowFocusChanged:0
+04-13 15:46:09.170 11504 11504 I ImeFocusController: onPreWindowFocus: skipped, hasWindowFocus=false mHasImeFocus=true
+04-13 15:46:09.171 11504 11504 I ImeFocusController: onPostWindowFocus: skipped, hasWindowFocus=false mHasImeFocus=true
+04-13 15:46:09.205 11504 11970 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:09.217 11504 11970 E GslbSdk-1.1.7-all-lulubox: LocalDNSProtocolMgr.requestProtocol() exception:Unable to resolve host "cdn.lulubox.com": No address associated with hostname
+04-13 15:46:09.217 11504 11970 E GslbSdk-1.1.7-all-lulubox: local parse error
+04-13 15:46:09.220 11504 11971 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [cdn.lulubox.com], serverIp: 141.148.206.227, is_https: false, httpsLevel: 0
+04-13 15:46:09.220 11504 11971 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=cdn.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:09.222 11504 11626 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [cdn.lulubox.com], serverIp: 43.153.239.145, is_https: false, httpsLevel: 0
+04-13 15:46:09.222 11504 11626 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=cdn.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:09.223 11504 11970 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [cdn.lulubox.com], serverIp: 80.225.202.73, is_https: false, httpsLevel: 0
+04-13 15:46:09.223 11504 11970 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=cdn.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:09.238 11504 11525 D InputTransport: Input channel destroyed: 'ClientS', fd=301
+04-13 15:46:09.365 11504 11504 D InputTransport: Input channel destroyed: 'ClientS', fd=287
+04-13 15:46:09.497 11504 11504 I ViewRootImpl@60edca2[MainActivity]: handleAppVisibility mAppVisible = true visible = false
+04-13 15:46:09.509 11504 11504 I ViewRootImpl@60edca2[MainActivity]: destroyHardwareResources: Callers=android.view.ViewRootImpl.performTraversals:3932 android.view.ViewRootImpl.doTraversal:3288 android.view.ViewRootImpl$TraversalRunnable.run:11344 android.view.Choreographer$CallbackRecord.run:1690 android.view.Choreographer$CallbackRecord.run:1699 android.view.Choreographer.doCallbacks:1154 android.view.Choreographer.doFrame:1080 android.view.Choreographer$FrameDisplayEventReceiver.run:1647 android.os.Handler.handleCallback:958 android.os.Handler.dispatchMessage:99 
+04-13 15:46:09.513 11504 11695 D OpenGLRenderer: CacheManager::trimMemory(20)
+04-13 15:46:09.530 11504 11504 D BLASTBufferQueue: [ViewRootImpl@60edca2[MainActivity]#4](f:0,a:1) destructor()
+04-13 15:46:09.530 11504 11504 D BufferQueueConsumer: [ViewRootImpl@60edca2[MainActivity]#4(BLAST Consumer)4](id:2cf000000004,api:0,p:-1,c:11504) disconnect
+04-13 15:46:09.531 11504 11504 I ViewRootImpl@60edca2[MainActivity]: Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)8 dur=14 res=0x402 s={false 0x0} ch=true seqId=0
+04-13 15:46:09.535 11504 11504 I ViewRootImpl@60edca2[MainActivity]: stopped(true) old = false
+04-13 15:46:09.535 11504 11504 D ViewRootImpl@60edca2[MainActivity]: WindowStopped on com.lulu.lulubox/com.lulu.lulubox.main.ui.MainActivity set to true
+04-13 15:46:09.535 11504 11695 D OpenGLRenderer: CacheManager::trimMemory(20)
+04-13 15:46:09.556 11504 11504 I ViewRootImpl@60edca2[MainActivity]: Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)8 dur=8 res=0x402 s={false 0x0} ch=false seqId=0
+04-13 15:46:09.576 11504 11695 D OpenGLRenderer: CacheManager::trimMemory(20)
+04-13 15:46:09.608 11504 11971 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:09.615 11504 11970 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:09.821 11504 11626 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:09.823 11504 11626 E GslbSdk-1.1.7-all-lulubox: LocalDNSProtocolMgr.requestProtocol() exception:Unable to resolve host "cdn.lulubox.com": No address associated with hostname
+04-13 15:46:09.823 11504 11626 E GslbSdk-1.1.7-all-lulubox: local parse error
+04-13 15:46:09.823 11504 11626 E GslbSdk-1.1.7-all-lulubox: LocalDNSProtocolMgr.requestProtocol() exception:Unable to resolve host "cdn.lulubox.com": No address associated with hostname
+04-13 15:46:09.823 11504 11626 E GslbSdk-1.1.7-all-lulubox: local parse error
+04-13 15:46:09.824 11504 11626 E GslbSdk-1.1.7-all-lulubox: LocalDNSProtocolMgr.requestProtocol() exception:Unable to resolve host "cdn.lulubox.com": No address associated with hostname
+04-13 15:46:09.824 11504 11626 E GslbSdk-1.1.7-all-lulubox: local parse error
+04-13 15:46:09.824 11504 11626 E GslbSdk-1.1.7-all-lulubox: LocalDNSProtocolMgr.requestProtocol() exception:Unable to resolve host "cdn.lulubox.com": No address associated with hostname
+04-13 15:46:09.824 11504 11626 E GslbSdk-1.1.7-all-lulubox: local parse error
+04-13 15:46:11.039 27057 27057 D OpenGLRenderer: HWUI - treat SMPTE_170M as sRGB
+04-13 15:46:11.047 27057 12418 D libMEOW : meow new tls: 0xf1ff9500
+04-13 15:46:11.049 27057 12418 W libc    : Access denied finding property "ro.vendor.mtk.gpu.glt"
+04-13 15:46:11.049 27057 12418 D libMEOW : meow reload base cfg path: na
+04-13 15:46:11.049 27057 12418 D libMEOW : meow reload overlay cfg path: na
+04-13 15:46:11.063 27057 27057 D AndroidRuntime: Shutting down VM
+--------- beginning of crash
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: FATAL EXCEPTION: main
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: Process: com.lulu.lulubox:x, PID: 27057
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.lulu.lulubox/com.lulu.unreal.client.stub.ShortcutHandleActivity}: java.lang.ClassCastException: android.os.Bundle cannot be cast to java.lang.String
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4164)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4322)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:139)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:96)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2685)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:230)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:319)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8934)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:588)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1103)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: Caused by: java.lang.ClassCastException: android.os.Bundle cannot be cast to java.lang.String
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at z1.aru.invoke(ProviderHook.java:171)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at $Proxy6.call(Unknown Source)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.provider.Settings$NameValueCache.getStringForUser(Settings.java:3598)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.provider.Settings$Global.getStringForUser(Settings.java:23271)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.provider.Settings$Global.getString(Settings.java:23254)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.provider.Settings$Global.getInt(Settings.java:23471)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at com.android.internal.policy.PhoneWindow.<init>(PhoneWindow.java:416)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at com.android.internal.policy.PhoneWindow.<init>(PhoneWindow.java:434)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.Activity.attach(Activity.java:8852)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4096)
+04-13 15:46:11.069 27057 27057 E AndroidRuntime: 	... 12 more
+04-13 15:46:11.077 27057 12418 E QT      : [QT]file does not exist
+04-13 15:46:11.078 27057 12418 D libMEOW : applied 1 plugins for [com.lulu.lulubox:x]:
+04-13 15:46:11.078 27057 12418 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xf3c9f800
+04-13 15:46:11.078 27057 12418 D libMEOW : rebuild call chain: 0xf1fdca80
+04-13 15:46:11.180 11504 11675 I FA      : Application backgrounded at: timestamp_millis: 1744548369180
+04-13 15:46:11.270 27057 27057 I Process : Sending signal. PID: 27057 SIG: 9
+04-13 15:46:12.208 12507 12507 I .lulu.lulubox:x: Using CollectorTypeCMC GC.
+04-13 15:46:12.217 12507 12507 E .lulu.lulubox:x: Not starting debugger since process cannot load the jdwp agent.
+04-13 15:46:12.223 12507 12507 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+04-13 15:46:12.228 12507 12507 D ActivityThread: setConscryptValidator
+04-13 15:46:12.228 12507 12507 D ActivityThread: setConscryptValidator - put
+04-13 15:46:12.257 12507 12507 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10829; state: DISABLED
+04-13 15:46:12.257 12507 12507 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10829; state: DISABLED
+04-13 15:46:12.264 12507 12507 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+04-13 15:46:12.270 11504 11970 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [lulubox.com, q-dynamic.lulubox.com, q-www.lulubox.com, www.lulubox.com, api.lulubox.com, cdn.lulubox.com, cdn1.lulubox.com, iupdateplf.lulubox.com, updateplftest.lulubox.com, iapipubless.lulubox.com], serverIp: 80.225.202.73, is_https: false, httpsLevel: 0
+04-13 15:46:12.270 11504 11627 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [lulubox.com, q-dynamic.lulubox.com, q-www.lulubox.com, www.lulubox.com, api.lulubox.com, cdn.lulubox.com, cdn1.lulubox.com, iupdateplf.lulubox.com, updateplftest.lulubox.com, iapipubless.lulubox.com], serverIp: 43.153.239.145, is_https: false, httpsLevel: 0
+04-13 15:46:12.271 11504 11627 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=lulubox.com,q-dynamic.lulubox.com,q-www.lulubox.com,www.lulubox.com,api.lulubox.com,cdn.lulubox.com,cdn1.lulubox.com,iupdateplf.lulubox.com,updateplftest.lulubox.com,iapipubless.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:12.271 11504 11970 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=lulubox.com,q-dynamic.lulubox.com,q-www.lulubox.com,www.lulubox.com,api.lulubox.com,cdn.lulubox.com,cdn1.lulubox.com,iupdateplf.lulubox.com,updateplftest.lulubox.com,iapipubless.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:12.271 12507 12507 D nativeloader: Configuring clns-4 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=26, uses_libraries=ALL, library_path=/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/lib/arm:/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/base.apk!/lib/armeabi-v7a, permitted_path=/data:/mnt/expand:/data/user/0/com.lulu.lulubox
+04-13 15:46:12.271 12507 12507 D nativeloader: Extending system_exposed_libraries: libface_landmark.arcsoft.so:liblow_light_hdr.arcsoft.so:libhigh_dynamic_range.arcsoft.so:libFacialAttributeDetection.arcsoft.so:libaudiomirroring_jni.audiomirroring.samsung.so:libBeauty_v4.camera.samsung.so:libexifa.camera.samsung.so:libjpega.camera.samsung.so:libOpenCv.camera.samsung.so:libImageScreener.camera.samsung.so:libMyFilter.camera.samsung.so:libtensorflowLite.myfilter.camera.samsung.so:libtensorflowlite_inference_api.myfilter.camera.samsung.so:libFace_Landmark_API.camera.samsung.so:libHpr_RecGAE_cvFeature_v1.0.camera.samsung.so:libHprFace_GAE_api.camera.samsung.so:libFacialBasedSelfieCorrection.camera.samsung.so:libHprFace_GAE_jni.camera.samsung.so:libcolor_engine.camera.samsung.so:libDLInterface_aidl.camera.samsung.so:libObjectAndSceneClassification_2.5_OD.camera.samsung.so:libSceneDetector_v1.camera.samsung.so:libQREngine.camera.samsung.so:libEventDetector.camera.samsung.so:libFood.camera.samsung.so:libFoodDetector.camera.samsung.so:libPortraitSolution.camera.s
+04-13 15:46:12.272 11504 11971 D GslbSdk-1.1.7-all-lulubox: HttpDns thread, host: [lulubox.com, q-dynamic.lulubox.com, q-www.lulubox.com, www.lulubox.com, api.lulubox.com, cdn.lulubox.com, cdn1.lulubox.com, iupdateplf.lulubox.com, updateplftest.lulubox.com, iapipubless.lulubox.com], serverIp: 141.148.206.227, is_https: false, httpsLevel: 0
+04-13 15:46:12.272 11504 11971 I GslbSdk-1.1.7-all-lulubox: Post Params, dns = dns=lulubox.com,q-dynamic.lulubox.com,q-www.lulubox.com,www.lulubox.com,api.lulubox.com,cdn.lulubox.com,cdn1.lulubox.com,iupdateplf.lulubox.com,updateplftest.lulubox.com,iapipubless.lulubox.com, gslbid = 7710e7ce-7dba-460f-a9f8-405156e397c5, devid = 
+04-13 15:46:12.288 12507 12507 D nativeloader: Configuring clns-5 for other apk /data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/base.apk. target_sdk_version=26, uses_libraries=, library_path=/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/lib/arm:/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/base.apk!/lib/armeabi-v7a, permitted_path=/data:/mnt/expand:/data/user/0/com.lulu.lulubox
+04-13 15:46:12.288 12507 12507 D nativeloader: Extending system_exposed_libraries: libface_landmark.arcsoft.so:liblow_light_hdr.arcsoft.so:libhigh_dynamic_range.arcsoft.so:libFacialAttributeDetection.arcsoft.so:libaudiomirroring_jni.audiomirroring.samsung.so:libBeauty_v4.camera.samsung.so:libexifa.camera.samsung.so:libjpega.camera.samsung.so:libOpenCv.camera.samsung.so:libImageScreener.camera.samsung.so:libMyFilter.camera.samsung.so:libtensorflowLite.myfilter.camera.samsung.so:libtensorflowlite_inference_api.myfilter.camera.samsung.so:libFace_Landmark_API.camera.samsung.so:libHpr_RecGAE_cvFeature_v1.0.camera.samsung.so:libHprFace_GAE_api.camera.samsung.so:libFacialBasedSelfieCorrection.camera.samsung.so:libHprFace_GAE_jni.camera.samsung.so:libcolor_engine.camera.samsung.so:libDLInterface_aidl.camera.samsung.so:libObjectAndSceneClassification_2.5_OD.camera.samsung.so:libSceneDetector_v1.camera.samsung.so:libQREngine.camera.samsung.so:libEventDetector.camera.samsung.so:libFood.camera.samsung.so:libFoodDetector.camera.samsung.so:libPortraitSolution.camera.s
+04-13 15:46:12.304 12507 12507 D nativeloader: Load libframework-connectivity-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+04-13 15:46:12.346 12507 12507 I MultiDex: VM with version 2.1.0 has multidex support
+04-13 15:46:12.346 12507 12507 I MultiDex: Installing application
+04-13 15:46:12.346 12507 12507 I MultiDex: VM has multidex support, MultiDex support library is disabled.
+04-13 15:46:12.361 12507 12507 W DownloadManager: Listening DownloadManager action  in process: Server
+04-13 15:46:12.415 12507 12507 I WebView : Load WebView provider: com.google.android.webview
+04-13 15:46:12.428 12507 12507 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10829; state: DISABLED
+04-13 15:46:12.450 12507 12507 D nativeloader: Load /data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/lib/arm/libyyshellv2.so using ns clns-5 from class loader (caller=/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/base.apk): ok
+04-13 15:46:12.450 12507 12507 W YYsecurity: yysec notify not found!
+04-13 15:46:12.485 12507 12507 E YYsecurity: state: 0, e948e01ba413e011bd13b510b30cb243b345a915b216b10ce619b517a943e145e511e510e218b412b50da457be01b50fb70fb613a94beb58fd0da444f653c952e31ba452f142e744f752a801e159f053e51ba401
+04-13 15:46:12.486 12507 12507 D nativeloader: Load /data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/lib/arm/libmmkv_32.so using ns clns-5 from class loader (caller=/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/base.apk): ok
+04-13 15:46:12.487 12507 12507 I MMKV    : page size:4096
+04-13 15:46:12.487 12507 12507 I MMKV    : root dir: /data/user/0/com.lulu.lulubox/files/mmkv
+04-13 15:46:12.487 12507 12507 I MMKV    : loading [lulubox_mmkv_id] with 2515 size in total, file size is 4096
+04-13 15:46:12.487 12507 12507 I MMKV    : loading [lulubox_mmkv_id] with crc 1807138652 sequence 6
+04-13 15:46:12.487 12507 12507 I MMKV    : loaded [lulubox_mmkv_id] with 61 values
+04-13 15:46:12.497 12507 12507 D nativeloader: Load /data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/lib/arm/libcrashreport.so using ns clns-5 from class loader (caller=/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/base.apk!classes2.dex): ok
+04-13 15:46:12.497 12507 12507 W CrashReport: jni onload
+04-13 15:46:12.497 12507 12507 W CrashReport: jni loaded JNI_VERSION_1_4
+04-13 15:46:12.502 12507 12507 W CrashReport: g_handlerEvent->mFinishSymbolCallback = -1060832532
+04-13 15:46:12.504 12507 12507 W Settings: Setting android_id has moved from android.provider.Settings.System to android.provider.Settings.Secure, returning read-only value.
+04-13 15:46:12.510 12507 12507 W ProviderHook: call: call ([AttributionSource { uid = 10829, packageName = com.lulu.lulubox, attributionTag = null, token = android.os.Binder@146dfb4, next = null }, settings, GET_secure, android_id, Bundle[{_track_generation=null}]]) with error
+04-13 15:46:12.517 12507 12507 I HdLog   : [HdLog] initLogConfig is empty(P:12507)(T:2)(C:Class)at (L.java:332)
+04-13 15:46:12.519 12507 12536 I StatisSDK: [StatisSDK] new GeneralConfigTool && configKey:5d2642e9(P:12507)(T:39)(C:Class)at (GeneralProxy.java:53)
+04-13 15:46:12.519 12507 12507 I StatisSDK: [StatisSDK] registerActivityLifecycleMonitor = true(P:12507)(T:2)(C:LuluboxSDK)at (LuluboxSDK.java:696)
+04-13 15:46:12.521 12507 12536 I StatisSDK: [StatisSDK] testServer = null(P:12507)(T:39)(C:)at (LuluboxSDK.java:518)
+04-13 15:46:12.521 12507 12536 I StatisSDK: [StatisSDK] isAbroad = false(P:12507)(T:39)(C:)at (LuluboxSDK.java:519)
+04-13 15:46:12.521 12507 12536 I StatisSDK: [StatisSDK] isLogOn = false(P:12507)(T:39)(C:)at (LuluboxSDK.java:521)
+04-13 15:46:12.524 12507 12536 I StatisSDK: [StatisSDK] new GeneralStatisTool && configKey:5d2642e9(P:12507)(T:39)(C:Class)at (GeneralProxy.java:37)
+04-13 15:46:12.524 12507 12536 I StatisSDK: [StatisSDK] init finish! appId:5d2642e92be6f4077ae09db5e42ba4af; appkey:5d2642e92be6f4077ae09db5e42ba4af; from:official; ver:6.2.2; sdkver:3.4.65(P:12507)(T:39)(C:)at (StatisAPI.java:106)
+04-13 15:46:12.530 12507 12542 W ProviderHook: call: call ([AttributionSource { uid = 10829, packageName = com.lulu.lulubox, attributionTag = null, token = android.os.Binder@146dfb4, next = null }, settings, GET_global, sqlite_compatibility_wal_flags, Bundle[{_track_generation=null}]]) with error
+04-13 15:46:12.530 12507 12507 E LogService: ------LogService init--------
+04-13 15:46:12.533 12507 12537 W ProviderHook: call: call ([AttributionSource { uid = 10829, packageName = com.lulu.lulubox, attributionTag = null, token = android.os.Binder@146dfb4, next = null }, settings, GET_system, HdSdkBBAVip, Bundle[{_track_generation=null}]]) with error
+04-13 15:46:12.538 12507 12507 I LogConfig: apply
+04-13 15:46:12.540 12507 12507 E LogService: path = /storage/emulated/0/Android/data/com.lulu.lulubox/cache/logs
+04-13 15:46:12.541 12507 12507 W .lulu.lulubox:x: SuspendThreadByPeer failed for unattached thread: 0xf297b600
+04-13 15:46:12.542 12507 12507 D nativeloader: Load /data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/lib/arm/libyylog.so using ns clns-5 from class loader (caller=/data/app/~~dFN_d9yQSMHsWwatm9BVTg==/com.lulu.lulubox-ZkTMzAKmrZLsDewC_CG4jQ==/base.apk!classes2.dex): ok
+04-13 15:46:12.544 12507 12548 D ConsoleLog: seq--------> 0
+04-13 15:46:12.719 11504 11971 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:12.728 11504 11970 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:12.891 11504 11627 I GslbSdk-1.1.7-all-lulubox: http POST data failed, code = 404
+04-13 15:46:14.040 12507 12507 D OpenGLRenderer: HWUI - treat SMPTE_170M as sRGB
+04-13 15:46:14.045 12507 12596 D libMEOW : meow new tls: 0xf2840b00
+04-13 15:46:14.045 12507 12596 W libc    : Access denied finding property "ro.vendor.mtk.gpu.glt"
+04-13 15:46:14.045 12507 12596 D libMEOW : meow reload base cfg path: na
+04-13 15:46:14.045 12507 12596 D libMEOW : meow reload overlay cfg path: na
+04-13 15:46:14.047 12507 12596 E QT      : [QT]file does not exist
+04-13 15:46:14.047 12507 12596 D libMEOW : applied 1 plugins for [com.lulu.lulubox:x]:
+04-13 15:46:14.047 12507 12596 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xf3c9f800
+04-13 15:46:14.048 12507 12596 D libMEOW : rebuild call chain: 0xf2848b00
+04-13 15:46:14.049 12507 12507 D AndroidRuntime: Shutting down VM
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: FATAL EXCEPTION: main
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: Process: com.lulu.lulubox:x, PID: 12507
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.lulu.lulubox/com.lulu.unreal.client.stub.ShortcutHandleActivity}: java.lang.ClassCastException: android.os.Bundle cannot be cast to java.lang.String
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4164)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4322)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:139)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:96)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2685)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:230)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:319)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8934)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:588)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1103)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: Caused by: java.lang.ClassCastException: android.os.Bundle cannot be cast to java.lang.String
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at z1.aru.invoke(ProviderHook.java:171)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at java.lang.reflect.Proxy.invoke(Proxy.java:1006)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at $Proxy6.call(Unknown Source)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.provider.Settings$NameValueCache.getStringForUser(Settings.java:3598)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.provider.Settings$Global.getStringForUser(Settings.java:23271)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.provider.Settings$Global.getString(Settings.java:23254)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.provider.Settings$Global.getInt(Settings.java:23471)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at com.android.internal.policy.PhoneWindow.<init>(PhoneWindow.java:416)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at com.android.internal.policy.PhoneWindow.<init>(PhoneWindow.java:434)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.Activity.attach(Activity.java:8852)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4096)
+04-13 15:46:14.050 12507 12507 E AndroidRuntime: 	... 12 more
+CrashTypeJava heppen, dumpFile = /storage/emulated/0/com.lulu.lulubox/crash/925ffc0b-da79-47b0-973b-e0118bf7b31e.dmp, dumpSymbolFile = null
+start report crash[crash id = 8f70c632-e47b-44ec-b986-066e9acdae5d]
